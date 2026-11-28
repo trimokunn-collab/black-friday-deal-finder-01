@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday 2026 deals, checked</title>
+<meta name="description" content="Twenty real Black Friday 2026 deals, each checked on 28 Nov 2026 at its store or in a deals roundup that names the store, with an honest verdict on whether each is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1 class="brand">Bargain <span>Beacon</span></h1>
+    <p class="tagline">Black Friday 2026 deals, checked one by one — no inflated “was” prices, no guesses.</p>
+    <p class="stats-line" id="stats-line">Loading deals…</p>
+  </div>
+</header>
+
+<section class="controls" aria-label="Find a deal">
+  <div class="search-row">
+    <input type="search" id="search" placeholder="Search deals, stores, categories…" aria-label="Search deals">
+    <select id="store-filter" aria-label="Filter by store">
+      <option value="All">All stores</option>
+    </select>
+    <select id="discount-filter" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort-order" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest discount</option>
+      <option value="priceLow">Lowest price</option>
+      <option value="priceHigh">Highest price</option>
+      <option value="name">Name A–Z</option>
+    </select>
+  </div>
+  <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+</section>
+
+<p class="result-count" id="result-count" aria-live="polite">Showing all 20 deals</p>
+
+<main class="deal-grid" id="deal-grid"></main>
+
+<p class="empty-note" id="empty-note" hidden>No deals match those filters. Try clearing the search or lowering the discount.</p>
+
+<footer class="page-foot">
+  <p>Every price on this page was read on 28 November 2026 — from the store’s own product page, or from a deals roundup that names the store (The Shortcut, iClarified, Popular Science). Each card says where its price was read. Discounts are computed from the sale and usual prices shown. Prices can change or sell out: check the store page before you buy.</p>
+  <p>“New low” means the cheapest the product has sold for in the roundups we read; “Great price” means far below its usual street price; “Good deal” means a solid discount; “Modest cut” means a small one. A big “was” price alone never earns a good verdict — the evidence on each card is what counts.</p>
+</footer>
+</body>
+</html>
